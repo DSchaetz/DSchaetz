@@ -24,6 +24,7 @@ I enjoy working with technology, building networks, troubleshooting technical is
 
 - [Cisco Network Design](https://github.com/DSchaetz/cisco-network-design) — Network configuration, routing, redundancy, and troubleshooting.
 - [Python Document Statistics](https://github.com/DSchaetz/python-document-statistics) — Text analysis and word frequency using Python.
+- [AWS Cloud Architecture Capstone](https://github.com/DSchaetz/aws-cloud-architecture-capstone) — AWS infrastructure deployment, load balancing, Auto Scaling, network security, and MySQL database integration.
 
 ## Currently Working On
 
